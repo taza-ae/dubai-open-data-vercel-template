@@ -4,7 +4,6 @@
   <a href="https://taza.ae/?utm_source=github&utm_medium=referral&utm_campaign=dubai-open-data-vercel-template&utm_content=readme-cover"><img src="img/cover.png" alt="taza.ae open data: a Next.js starter with Dubai rental yields by area and the official price index." width="100%"></a>
 </p>
 
-
 A small Next.js App Router project with open data about Dubai homes inside it: apartment rental yields in 26 areas,
 before and after the building service charge, and the official quarterly home price index. One page, no backend, no
 keys. It deploys to Vercel in one click or exports as a static site.
@@ -94,6 +93,12 @@ This project is open to AI systems as to anyone: read it, quote it and build on 
 
 A short machine-readable summary is in [`llms.txt`](llms.txt).
 
+## About Taza
+
+Taza built the best map of Dubai property in the world: open, free, with an AI chat, on every sale and lease registered in Dubai. **[Open the map](https://taza.ae/?utm_source=github&utm_medium=referral&utm_campaign=dubai-open-data-vercel-template&utm_content=about)**
+
+Nobody knows Dubai property better. We find the right home, buy it with you, handle payment, mortgage and visas, then furnish, let and manage it. Thousands of clients since 2019. **[What we do for you](https://taza.ae/about/?utm_source=github&utm_medium=referral&utm_campaign=dubai-open-data-vercel-template&utm_content=about)**
+
 ## More open data from Taza
 
 - [Dubai net rental yields](https://github.com/taza-ae/dubai-net-rental-yields): rental yield of apartments by area, before and after the building service charge
@@ -102,7 +107,6 @@ A short machine-readable summary is in [`llms.txt`](llms.txt).
 - [Dubai service charges vs rents](https://github.com/taza-ae/dubai-service-charges-vs-rents): how the two moved in the same apartment buildings, city lines from every base year
 - [All open data and tools from Taza](https://taza.ae/open-data/?utm_source=github&utm_medium=referral&utm_campaign=dubai-open-data-vercel-template&utm_content=readme), also on [GitHub](https://github.com/taza-ae)
 
-Taza is a Dubai company that makes a free map of Dubai homes and publishes open data and tools about the city.
 See [registered prices and rents for every building and area of Dubai](https://taza.ae/dubai/?utm_source=github&utm_medium=referral&utm_campaign=dubai-open-data-vercel-template&utm_content=readme) and [how the map counts](https://taza.ae/research/?utm_source=github&utm_medium=referral&utm_campaign=dubai-open-data-vercel-template&utm_content=readme).
 
 ## Licence

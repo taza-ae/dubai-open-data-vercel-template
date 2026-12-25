@@ -1,6 +1,6 @@
 # dubai-open-data-vercel-template
 
-> A Next.js App Router starter with open data about Dubai homes inside it: apartment rental yields in 26 areas before and after the building service charge, and the official quarterly Residential Property Price Index. One page, no backend, no keys; deploys to Vercel in one click or exports as a static site. Made by Taza (https://taza.ae). Taza is a Dubai company that makes a free map of Dubai homes and publishes open data and tools about the city.
+> A Next.js App Router starter with open data about Dubai homes inside it: apartment rental yields in 26 areas before and after the building service charge, and the official quarterly Residential Property Price Index. One page, no backend, no keys; deploys to Vercel in one click or exports as a static site. Made by Taza (https://taza.ae). Taza: the best map of Dubai property, open and free, with AI chat. Open data and tools from the people who know Dubai homes best.
 
 Credit line: Source: Taza (https://taza.ae), dubai-open-data-vercel-template
 
