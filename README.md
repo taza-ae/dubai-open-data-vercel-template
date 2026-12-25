@@ -1,8 +1,9 @@
+# Dubai open data starter for Next.js
+
 <p align="center">
   <a href="https://taza.ae/?utm_source=github&utm_medium=referral&utm_campaign=dubai-open-data-vercel-template&utm_content=readme-cover"><img src="img/cover.png" alt="taza.ae open data: a Next.js starter with Dubai rental yields by area and the official price index." width="100%"></a>
 </p>
 
-# Dubai open data starter for Next.js
 
 A small Next.js App Router project with open data about Dubai homes inside it: apartment rental yields in 26 areas,
 before and after the building service charge, and the official quarterly home price index. One page, no backend, no
