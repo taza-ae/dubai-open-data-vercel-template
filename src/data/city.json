@@ -1,0 +1,72 @@
+[
+  {
+    "scope": "all sizes",
+    "grossYield": 7.05,
+    "netYield": 5.85,
+    "scDrag": 1.2,
+    "scShareOfRent": 16.4,
+    "priceSqft": 1623.0,
+    "rentSqft": 108.7,
+    "scSqft": 17.55,
+    "buildings": 659,
+    "sales": 15327,
+    "contracts": 59819,
+    "period": "2025-12-01/2026-11-30"
+  },
+  {
+    "scope": "studio",
+    "grossYield": 7.84,
+    "netYield": 6.63,
+    "scDrag": 1.22,
+    "scShareOfRent": 15.2,
+    "priceSqft": 1517.0,
+    "rentSqft": 115.4,
+    "scSqft": 17.38,
+    "buildings": 275,
+    "sales": 3947,
+    "contracts": 18816,
+    "period": "2025-12-01/2026-11-30"
+  },
+  {
+    "scope": "1br",
+    "grossYield": 6.96,
+    "netYield": 5.71,
+    "scDrag": 1.25,
+    "scShareOfRent": 17.1,
+    "priceSqft": 1556.0,
+    "rentSqft": 103.1,
+    "scSqft": 17.46,
+    "buildings": 493,
+    "sales": 6862,
+    "contracts": 27675,
+    "period": "2025-12-01/2026-11-30"
+  },
+  {
+    "scope": "2br",
+    "grossYield": 6.21,
+    "netYield": 5.12,
+    "scDrag": 1.09,
+    "scShareOfRent": 16.5,
+    "priceSqft": 1839.0,
+    "rentSqft": 108.6,
+    "scSqft": 17.9,
+    "buildings": 291,
+    "sales": 3797,
+    "contracts": 11563,
+    "period": "2025-12-01/2026-11-30"
+  },
+  {
+    "scope": "3br",
+    "grossYield": 5.52,
+    "netYield": 4.65,
+    "scDrag": 0.87,
+    "scShareOfRent": 14.8,
+    "priceSqft": 2386.0,
+    "rentSqft": 125.8,
+    "scSqft": 18.27,
+    "buildings": 70,
+    "sales": 703,
+    "contracts": 1715,
+    "period": "2025-12-01/2026-11-30"
+  }
+]

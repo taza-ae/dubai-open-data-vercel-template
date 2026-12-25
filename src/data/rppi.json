@@ -1,0 +1,164 @@
+[
+  {
+    "period": "2020-Q1",
+    "all": 67.63,
+    "flats": 72.84,
+    "villas": 55.47
+  },
+  {
+    "period": "2020-Q2",
+    "all": 66.97,
+    "flats": 72.34,
+    "villas": 54.47
+  },
+  {
+    "period": "2020-Q3",
+    "all": 64.43,
+    "flats": 68.62,
+    "villas": 54.51
+  },
+  {
+    "period": "2020-Q4",
+    "all": 65.15,
+    "flats": 68.87,
+    "villas": 56.25
+  },
+  {
+    "period": "2021-Q1",
+    "all": 66.3,
+    "flats": 69.51,
+    "villas": 58.49
+  },
+  {
+    "period": "2021-Q2",
+    "all": 67.64,
+    "flats": 69.29,
+    "villas": 63.18
+  },
+  {
+    "period": "2021-Q3",
+    "all": 73.52,
+    "flats": 75.5,
+    "villas": 68.3
+  },
+  {
+    "period": "2021-Q4",
+    "all": 75.45,
+    "flats": 76.64,
+    "villas": 71.9
+  },
+  {
+    "period": "2022-Q1",
+    "all": 77.0,
+    "flats": 79.13,
+    "villas": 71.4
+  },
+  {
+    "period": "2022-Q2",
+    "all": 78.82,
+    "flats": 80.54,
+    "villas": 74.07
+  },
+  {
+    "period": "2022-Q3",
+    "all": 81.98,
+    "flats": 84.0,
+    "villas": 76.54
+  },
+  {
+    "period": "2022-Q4",
+    "all": 84.71,
+    "flats": 87.38,
+    "villas": 77.85
+  },
+  {
+    "period": "2023-Q1",
+    "all": 88.06,
+    "flats": 90.63,
+    "villas": 81.34
+  },
+  {
+    "period": "2023-Q2",
+    "all": 90.35,
+    "flats": 92.03,
+    "villas": 85.52
+  },
+  {
+    "period": "2023-Q3",
+    "all": 93.16,
+    "flats": 94.55,
+    "villas": 88.93
+  },
+  {
+    "period": "2023-Q4",
+    "all": 93.27,
+    "flats": 93.68,
+    "villas": 91.18
+  },
+  {
+    "period": "2024-Q1",
+    "all": 97.52,
+    "flats": 97.76,
+    "villas": 95.73
+  },
+  {
+    "period": "2024-Q2",
+    "all": 98.07,
+    "flats": 98.33,
+    "villas": 96.08
+  },
+  {
+    "period": "2024-Q3",
+    "all": 101.36,
+    "flats": 101.16,
+    "villas": 102.93
+  },
+  {
+    "period": "2024-Q4",
+    "all": 103.05,
+    "flats": 102.75,
+    "villas": 105.27
+  },
+  {
+    "period": "2025-Q1",
+    "all": 105.91,
+    "flats": 105.54,
+    "villas": 108.68
+  },
+  {
+    "period": "2025-Q2",
+    "all": 107.39,
+    "flats": 106.55,
+    "villas": 113.7
+  },
+  {
+    "period": "2025-Q3",
+    "all": 108.12,
+    "flats": 107.74,
+    "villas": 111.03
+  },
+  {
+    "period": "2025-Q4",
+    "all": 110.51,
+    "flats": 109.3,
+    "villas": 119.68
+  },
+  {
+    "period": "2026-Q1",
+    "all": 112.96,
+    "flats": 112.0,
+    "villas": 120.29
+  },
+  {
+    "period": "2026-Q2",
+    "all": 109.5,
+    "flats": 108.36,
+    "villas": 118.11
+  },
+  {
+    "period": "2026-Q3",
+    "all": 108.45,
+    "flats": 106.83,
+    "villas": 120.69
+  }
+]
