@@ -1,7 +1,7 @@
 {
   "title": "Dubai open data starter for Next.js",
   "upload_type": "software",
-  "description": "<p>A Next.js App Router starter that shows Dubai apartment rental yields by area, before and after the service charge, and the official quarterly home price index, from JSON files inside the project. No backend, no keys. It deploys to Vercel in one click or exports to a static site.</p><p>Official figures: Dubai Land Department, Dubai Data and Statistics Establishment. The publishers have not reviewed or endorsed this work. Periods are stated in the data files.</p><p><a href=\"https://taza.ae/\">Taza</a> is a Dubai company that makes a free map of Dubai homes and publishes open data and tools about the city.</p>",
+  "description": "<p>A Next.js App Router starter that shows Dubai apartment rental yields by area, before and after the service charge, and the official quarterly home price index, from JSON files inside the project. No backend, no keys. It deploys to Vercel in one click or exports to a static site.</p><p>Official figures: Dubai Land Department, Dubai Data and Statistics Establishment. The publishers have not reviewed or endorsed this work. Periods are stated in the data files.</p><p><a href=\"https://taza.ae/\">Taza</a>: the best map of Dubai property, open and free, with AI chat. Open data and tools from the people who know Dubai homes best.</p>",
   "creators": [
     {
       "name": "Taza"
