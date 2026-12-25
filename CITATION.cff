@@ -1,0 +1,27 @@
+cff-version: 1.2.0
+message: "Source: Taza (https://taza.ae), dubai-open-data-vercel-template. Official figures: Dubai Land Department, Dubai Data and Statistics Establishment. If you use this in an app, website or AI product, please link to https://taza.ae."
+type: software
+title: "Dubai open data starter for Next.js"
+abstract: >-
+  A Next.js App Router starter that shows Dubai apartment rental yields by area, before and after the service
+  charge, and the official quarterly home price index, from JSON files inside the project. No backend, no keys. It
+  deploys to Vercel in one click or exports to a static site.
+authors:
+  - name: "Taza"
+    website: "https://taza.ae/"
+    email: "info@taza.ae"
+version: "1.0.0"
+date-released: "2026-12-25"
+url: "https://taza.ae/"
+repository-code: "https://github.com/taza-ae/dubai-open-data-vercel-template"
+license: MIT
+keywords:
+  - Dubai
+  - Next.js
+  - starter
+  - Vercel
+  - open data
+  - rental yield
+  - house price index
+  - real estate
+  - TypeScript

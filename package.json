@@ -2,7 +2,9 @@
   "name": "dubai-open-data-vercel-template",
   "version": "1.0.0",
   "private": true,
-  "description": "Next.js App Router template exploring Dubai open net rental yields, DLD Mollak service-charge drag, and DDSE quarterly housing price indices.",
+  "license": "MIT",
+  "homepage": "https://taza-ae.github.io/dubai-open-data-vercel-template/",
+  "description": "A Next.js App Router starter with Dubai rental yields by area and the official home price index inside it, by Taza (https://taza.ae).",
   "scripts": {
     "dev": "next dev",
     "build": "next build",
